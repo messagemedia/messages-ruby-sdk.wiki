@@ -3,4 +3,4 @@ Welcome to the MessageMedia Ruby Wiki where you'll find lots of additional infor
 * [Getting Started](https://github.com/messagemedia/messages-ruby-sdk/blob/master/README.md)
 * [Documentation](https://github.com/messagemedia/messages-ruby-sdk/blob/master/DOCUMENTATION.md)
 * [Bug reports](https://github.com/messagemedia/messages-ruby-sdk/issues) - If you discover a problem with the SDK, we would like to know about it!
-* [Contributing]() - We hope that you will consider contributing to our SDK!
+* [Contributing](https://github.com/messagemedia/messages-ruby-sdk/wiki/Contributing) - We hope that you will consider contributing to our SDK!
