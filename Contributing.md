@@ -1,4 +1,4 @@
-We hope that you will consider contributing to Devise. You can contribute in many ways. For example, you might:
+We hope that you will consider contributing to MessageMedia Ruby SDK. You can contribute in many ways. For example, you might:
 
 * add documentation and “how-to” articles to the README or Wiki.
 * help people with the questions they ask on the Slack channel.
